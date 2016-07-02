@@ -1,0 +1,21 @@
+Welcome to the simple-cms wiki!
+This is my first Ruby on Rails project!:) I've got to learn a lot! I will be building my own blog with the skills that I learn from it so stay classsyyyy!
+
+
+
+![](simple-cms/images/1.png)
+
+
+![](simple-cms/images/2.png)
+
+
+![](simple-cms/images/3.png)
+
+
+
+![](simple-cms/images/4.png)
+
+
+
+
+![](simple-cms/images/5.png)
