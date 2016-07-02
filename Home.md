@@ -3,7 +3,7 @@ This is my first Ruby on Rails project!:) I've got to learn a lot! I will be bui
 
 
 
-![](simple-cms/images/1.png)
+![](https://github.com/Mr-Perfection/simple-cms/blob/master/images/5.png)
 
 
 ![](simple-cms/images/2.png)
